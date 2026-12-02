@@ -11,13 +11,13 @@ interface Chip {
 const chips: Chip[] = [
   {
     icon: <StarIcon />,
-    label: '4.9★',
-    sub: 'Customer rating',
+    label: 'Upfront',
+    sub: 'Price before you book',
   },
   {
     icon: <ShieldIcon />,
-    label: '$2M',
-    sub: 'Damage coverage',
+    label: '$5,000',
+    sub: 'Damage claims'
   },
   {
     icon: <CheckIcon />,

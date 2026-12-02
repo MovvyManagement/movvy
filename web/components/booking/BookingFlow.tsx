@@ -259,7 +259,7 @@ function WhereWhen({ draft, update, onNext }: { draft: Draft; update: (p: Partia
   return (
     <>
       <h1 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">Book your move</h1>
-      <p className="mt-2 text-silver-600">Vetted crews, live tracking and honest hourly pricing, anywhere in Alberta.</p>
+      <p className="mt-2 text-silver-600">Vetted crews, live tracking and honest hourly pricing.</p>
       <Card className="mt-6 space-y-5">
         <AddressField label="Moving from" placeholder="Start typing your pickup address" value={draft.pickup} onChange={(pickup) => update({ pickup })} />
         <AddressField label="Moving to" placeholder="Start typing your drop-off address" value={draft.dropoff} onChange={(dropoff) => update({ dropoff })} />

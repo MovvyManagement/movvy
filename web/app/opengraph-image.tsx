@@ -86,10 +86,10 @@ export default function OG() {
                 fontWeight: 700,
               }}
             >
-              Alberta wide
+              Your move, a tap away
             </span>
             <span style={{ color: 'rgba(250,250,248,0.6)' }}>
-              No deposits · honest hourly · live tracking
+              Upfront price · honest hourly · live tracking
             </span>
           </div>
           <div style={{ fontWeight: 700, fontSize: 32 }}>movvy.ca</div>

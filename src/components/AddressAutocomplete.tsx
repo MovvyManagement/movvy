@@ -183,7 +183,7 @@ export function AddressAutocomplete({
           <View className="flex-row items-center px-3 py-2 bg-silver-50">
             <Ionicons name="location-outline" size={10} color="#A1A1AA" />
             <Text className="ml-1.5 text-[10px] text-silver-400">
-              Alberta-wide address search
+              Address search
             </Text>
           </View>
         </View>

@@ -19,7 +19,7 @@ const guarantees = [
   },
   {
     title: 'Rated every move',
-    body: 'Drop below 4.5 stars and you\'re off the platform. No exceptions, no second chances on safety.',
+    body: 'Customers rate every move, and you can see your crew\'s rating before they arrive.',
   },
 ];
 
@@ -53,7 +53,7 @@ export function MeetCrew() {
               <p className="text-[11px] font-bold uppercase tracking-wider text-silver-500">
                 Verified
               </p>
-              <p className="text-sm font-bold text-ink-900">Crew Lead · 4.9★</p>
+              <p className="text-sm font-bold text-ink-900">Crew Lead · ID verified</p>
             </div>
           </div>
         </div>

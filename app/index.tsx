@@ -51,7 +51,7 @@ export default function Welcome() {
               line above gives the brand instant credibility. */}
           <View className="flex-1 justify-start pt-10">
             <Text className="text-4xl font-bold text-ink-900 leading-[44px]">
-              Moving Made Easy,{'\n'}One Click at a Time.
+              Your move,{'\n'}a tap away.
             </Text>
             <Text className="mt-4 text-base text-silver-500 leading-6">
               Book trusted movers in minutes. Track your move in real time.
@@ -93,13 +93,13 @@ export default function Welcome() {
                   ))}
                 </View>
                 <Text className="ml-3 text-xs text-silver-600">
-                  <Text className="font-bold text-ink-900">{TOTAL_MOVES_TAGLINE} moves</Text> across Alberta · {AVG_RATING_TAGLINE}★ avg
+                  <Text className="font-bold text-ink-900">{TOTAL_MOVES_TAGLINE} moves</Text> booked · {AVG_RATING_TAGLINE}★ avg
                 </Text>
               </View>
             ) : (
               <View className="mt-5 flex-row items-center">
                 <View className="h-2 w-2 rounded-full bg-brand-600" />
-                <Text className="ml-2 text-xs text-silver-600">Now booking moves across Alberta</Text>
+                <Text className="ml-2 text-xs text-silver-600">Now booking moves in Calgary and Edmonton</Text>
               </View>
             )}
           </View>

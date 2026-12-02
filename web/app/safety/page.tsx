@@ -11,7 +11,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Safety Center',
   description:
-    'How Movvy keeps customers and crews safe — vetted partners, $2M insurance, SOS in-app, 24/7 support.',
+    'How Movvy keeps customers and crews safe: reviewed crews, damage claims up to $5,000, private calls and a one-tap emergency call.',
 };
 
 const pillars = [
@@ -21,9 +21,9 @@ const pillars = [
       "We don't onboard a driver until we've verified government ID, driver's license, and vehicle registration. Background checks run before the first job.",
   },
   {
-    title: '$2M commercial liability',
+    title: 'Damage claims up to $5,000',
     body:
-      'Every Movvy move is covered up to two million dollars in damage. If something goes wrong, we open a claim within minutes of you reporting it.',
+      "Every crew carries its own insurance, and Movvy handles damage claims up to $5,000 for anything the crew is responsible for. Report it through support within 7 days of your move, with photos.",
   },
   {
     title: 'Phone proxy — your number stays private',
@@ -31,9 +31,9 @@ const pillars = [
       'When you and your Crew call or text each other, both numbers are masked through a Movvy proxy. Your real number is never shared.',
   },
   {
-    title: 'In-app SOS',
+    title: 'Emergency call in one tap',
     body:
-      "One tap from any move screen alerts Movvy support and your emergency contact, with your location and active move ID. We're on the line in under 60 seconds.",
+      "The safety screen in the app calls 911 with one tap. You can also reach Movvy support from the app at any point during your move.",
   },
   {
     title: 'Audit trail on every move',

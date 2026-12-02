@@ -39,7 +39,7 @@ export function AddressField({
     const known = cachedAddresses(query);
     if (known) {
       setMatches(known);
-      setNote(known.length ? null : 'No Alberta address matched. Movvy currently serves Alberta only.');
+      setNote(known.length ? null : 'No address matched in our service area. Movvy is live in Calgary, Edmonton and nearby cities.');
       setOpen(true);
       setBusy(false);
       return;
@@ -50,7 +50,7 @@ export function AddressField({
       try {
         const results = await searchAddresses(query, controller.signal);
         setMatches(results);
-        setNote(results.length ? null : 'No Alberta address matched. Movvy currently serves Alberta only.');
+        setNote(results.length ? null : 'No address matched in our service area. Movvy is live in Calgary, Edmonton and nearby cities.');
         setOpen(true);
         setBusy(false);
       } catch (e) {

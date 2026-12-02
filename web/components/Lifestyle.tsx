@@ -40,23 +40,23 @@ export function Lifestyle() {
               The day you dreaded is the easiest part of the move.
             </h2>
             <p className="mt-5 text-base leading-relaxed text-white/70">
-              Branded boxes drop-shipped to your door. A vetted crew that shows
-              up on time, in uniform, with the right truck. Live tracking so
-              your evening doesn&apos;t hinge on a guess. That&apos;s Movvy.
+              A vetted crew that shows up with the right truck, a price you
+              see before you book, and live tracking so your evening
+              doesn&apos;t hinge on a guess. That&apos;s Movvy.
             </p>
 
             <div className="mt-8 inline-flex flex-wrap items-center gap-x-6 gap-y-3 rounded-2xl border border-white/10 bg-white/5 px-5 py-4 backdrop-blur">
               <div>
-                <p className="text-2xl font-bold text-white">4.9★</p>
+                <p className="text-2xl font-bold text-white">Live</p>
                 <p className="text-[11px] uppercase tracking-wider text-white/60">
-                  Average rating
+                  Truck tracking
                 </p>
               </div>
               <div className="hidden h-10 w-px bg-white/15 sm:block" />
               <div>
-                <p className="text-2xl font-bold text-white">2,400+</p>
+                <p className="text-2xl font-bold text-white">$5,000</p>
                 <p className="text-[11px] uppercase tracking-wider text-white/60">
-                  Alberta moves booked
+                  Damage claims
                 </p>
               </div>
             </div>

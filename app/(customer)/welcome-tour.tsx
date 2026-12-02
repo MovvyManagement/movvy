@@ -41,7 +41,7 @@ const SLIDES: Slide[] = [
     body: 'Two addresses, a date — that\'s it. Movvy picks the right crew and truck size based on your move type.',
     highlights: [
       'No phone calls, no quotes-by-email',
-      'Flat rate · Alberta-wide',
+      'Upfront estimate · billed on actual time',
       '20% deposit at booking · balance after the move',
     ],
   },
@@ -66,7 +66,7 @@ const SLIDES: Slide[] = [
       : 'Every Movvy crew is background-checked and verified. You message your crew inside the app, so your real number stays private.',
     highlights: [
       'Photo-ID + criminal record check',
-      `Damage coverage up to ${COVERAGE_AMOUNT} through Movvy`,
+      `Damage claims up to ${COVERAGE_AMOUNT} through Movvy`,
       'Tip your crew — it goes straight to them',
     ],
   },

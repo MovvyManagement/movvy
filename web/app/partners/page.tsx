@@ -15,7 +15,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Drive with Movvy',
   description:
-    'Alberta movers — solo operators, 2-person crews, and moving companies — earn more by driving with Movvy. No fees, weekly payouts.',
+    'Movers — solo operators, 2-person crews, and moving companies — earn more by driving with Movvy. No fees, weekly payouts.',
 };
 
 const benefits = [
@@ -49,7 +49,7 @@ export default function Partners() {
             More Jobs. Less Hassle.
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-base text-silver-600">
-            Movvy is Alberta's moving marketplace. We bring the customer; you
+            Movvy is the moving marketplace. We bring the customer; you
             keep doing what you're good at. Apply directly in the app —
             verification takes 24–48 hours.
           </p>

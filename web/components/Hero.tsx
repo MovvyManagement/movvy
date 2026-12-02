@@ -32,19 +32,19 @@ export function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-brand-600" />
             </span>
-            Now Serving All of Alberta
+            Now booking in Calgary, Edmonton and beyond
           </div>
 
           <h1 className="text-4xl font-bold leading-[1.02] tracking-tight text-ink-900 sm:text-5xl md:text-6xl lg:text-[68px]">
-            Moving made{' '}
+            Your move,{' '}
             <span className="bg-gradient-to-r from-brand-700 to-brand-500 bg-clip-text text-transparent">
-              simple.
+              a tap away.
             </span>
           </h1>
           <p className="mt-5 max-w-lg text-lg leading-relaxed text-silver-600">
             Reliable movers. Real-time tracking. Zero stress. Movvy gives you a
             vetted crew, honest hourly pricing, and live GPS from pickup to
-            drop-off — booked in under 60 seconds.
+            drop-off, booked in minutes.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4">

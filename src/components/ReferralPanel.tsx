@@ -50,7 +50,7 @@ export function ReferralPanel({ side }: { side: 'customer' | 'driver' }) {
 
   const shareText =
     side === 'customer'
-      ? `I'm using Movvy for moving in Alberta. Use my code ${code ?? ''} and we each get ${reward} in credit once you book your first move. movvy.ca`
+      ? `I'm using Movvy for my move. Use my code ${code ?? ''} and we each get ${reward} in credit once you book your first move. movvy.ca`
       : `Join me moving with Movvy. Use my code ${code ?? ''} when you sign up — we each get ${reward} in credit once you finish your first job. movvy.ca`;
 
   const copy = async () => {

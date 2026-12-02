@@ -305,7 +305,7 @@ export function buildReceiptHtml(data: ReceiptData): string {
       ${LOGO_SVG}
       <div>
         <div class="brand">Movvy</div>
-        <div class="muted" style="margin-top:-2px">Alberta's moving marketplace</div>
+        <div class="muted" style="margin-top:-2px">Your move, a tap away</div>
       </div>
     </div>
     <div class="doc-title">

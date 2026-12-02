@@ -76,8 +76,8 @@ const sections = [
   {
     title: '8. Insurance, damage & claims',
     body: [
-      'The Crew that performs a move is primarily responsible for loss or damage it causes. Movvy does not handle your goods and is not the mover, carrier, or insurer.',
-      'Movvy requires Crews to represent that they carry commercial liability insurance meeting our minimum standards; coverage and outcomes are determined by the Crew and its insurer.',
+      'The Crew that performs a move is responsible for loss or damage it causes, and every Crew carries its own commercial liability insurance meeting our minimum standards. Movvy does not handle your goods and is not the mover or carrier.',
+      'Movvy damage claims: for loss or damage the Crew is responsible for, Movvy handles your claim and covers verified losses up to CAD $5,000 per move. Any amount above that is settled between you, the Crew and the Crew\'s insurer.',
       'Inspect your items at completion. To use the in-app claims process, open a claim through support within 7 days of the move with reasonable evidence. Cash, jewellery, documents, and undisclosed high-value items may be excluded or limited.',
     ],
   },
@@ -101,7 +101,7 @@ const sections = [
     title: '11. Disclaimers & limitation of liability',
     body: [
       'The Services are provided "as is" and "as available" without warranties of any kind, to the maximum extent permitted by law.',
-      'Movvy is not liable for indirect, incidental, special, consequential, or punitive damages. Our total aggregate liability for any claim is limited to the greater of the platform fees you paid Movvy in the 90 days before the claim, or CAD $100.',
+      'Movvy is not liable for indirect, incidental, special, consequential, or punitive damages. Apart from Movvy damage claims under section 8, our total aggregate liability for any claim is limited to the greater of the platform fees you paid Movvy in the 90 days before the claim, or CAD $100.',
       'Nothing limits rights that cannot be waived under Alberta consumer-protection or privacy law, or liability for gross negligence, willful misconduct, or personal injury caused by our negligence where such limits are prohibited.',
     ],
   },

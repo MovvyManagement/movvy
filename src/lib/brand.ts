@@ -17,7 +17,7 @@ import Constants from 'expo-constants';
 export const APP_VERSION = Constants.expoConfig?.version ?? '—';
 
 /** "Movvy v1.0.0 · Alberta-wide" — the footer line on all three profiles. */
-export const APP_VERSION_LINE = `Movvy v${APP_VERSION} · Alberta-wide`;
+export const APP_VERSION_LINE = `Movvy v${APP_VERSION}`;
 
 /** Lifetime move count for the social-proof line on the welcome screen, e.g.
  *  '500+'. null until Movvy has real completed moves to count: an invented
@@ -33,8 +33,8 @@ export const AVG_RATING_TAGLINE: string | null = null;
  *  2026). Every coverage figure in the app reads from here, so the amount can
  *  never differ between screens again (it used to say $2,500 in two places). */
 export const COVERAGE_AMOUNT = '$5,000';
-export const COVERAGE_LABEL = `Up to ${COVERAGE_AMOUNT} in damage coverage through Movvy`;
-export const COVERAGE_SHORT = `${COVERAGE_AMOUNT} damage coverage through Movvy`;
+export const COVERAGE_LABEL = `Damage claims up to ${COVERAGE_AMOUNT} through Movvy`;
+export const COVERAGE_SHORT = `Damage claims up to ${COVERAGE_AMOUNT} through Movvy`;
 
 /** Movvy commission rate as a fraction of the booking total. Single source
  *  of truth for every partner-payout estimate across the driver/company UI —
@@ -69,9 +69,9 @@ export const COMMISSION_RATE_LABEL = `Movvy keeps ${COMMISSION_PCT}% · you keep
 // equal to the effective date means no separate counter to keep in sync.
 
 /** Effective date displayed at the top of the Terms screen + on signup. */
-export const TERMS_EFFECTIVE_DATE = 'June 2, 2026';
+export const TERMS_EFFECTIVE_DATE = 'December 2, 2026';
 /** Machine-comparable version — same date in ISO form. */
-export const TERMS_VERSION = '2026-06-02';
+export const TERMS_VERSION = '2026-12-02';
 
 /** Effective date for the privacy policy companion doc. Same cadence as
  *  the Terms; bump when the policy text changes. */

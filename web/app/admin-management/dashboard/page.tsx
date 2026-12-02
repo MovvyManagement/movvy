@@ -146,7 +146,7 @@ export default async function DashboardPage() {
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <RedFlagIcon />
           <h2 className="text-sm font-bold uppercase tracking-wider text-red-800">Red flags</h2>
-          <span className="text-xs text-red-700">· fix before taking real payments</span>
+          <span className="text-xs text-red-700">· needs your attention</span>
         </div>
         <p className="mt-1 text-xs text-red-700">
           {d.payments_live
@@ -155,8 +155,8 @@ export default async function DashboardPage() {
         </p>
         <div className="mt-4 grid gap-3 md:grid-cols-2">
           <RedFlag
-            title="Unrefunded deposits"
-            body="When the hourly job closes a request nobody accepted, the customer's deposit is not refunded automatically. Each one waits in Refunds, one click per move, back to the card they paid with."
+            title="Deposits to refund"
+            body="Requests nobody accepted, and accepted jobs that were never started, are cancelled automatically, but their deposits are refunded by hand. Each one waits in Refunds, one click per move, back to the card the customer paid with."
             affected={d.deposits_owed}
             affectedNote={
               d.deposits_owed.length > 0 && d.deposits_owed_cents != null
@@ -172,10 +172,10 @@ export default async function DashboardPage() {
             }
           />
           <RedFlag
-            title="Accepted jobs never close"
-            body="A job a crew accepted but never started is not closed automatically when its date passes. It stays open in the crew's Scheduled list and the customer's app until someone cancels it from the move page."
+            title="Accepted jobs not started"
+            body="A crew accepted these but never started them, and the move day has ended. Reschedule, reassign or cancel from the move page. If nothing changes by noon the next day, Movvy cancels it, tells the customer and crew, and adds the deposit to Refunds."
             affected={d.stale_accepted}
-            affectedNote={d.stale_accepted.length > 0 ? 'Past their move date and still open' : undefined}
+            affectedNote={d.stale_accepted.length > 0 ? 'Closing automatically at noon the day after the move' : undefined}
           />
         </div>
       </div>
@@ -498,7 +498,7 @@ function RedFlag({
           ) : null}
         </div>
       ) : (
-        <div className="mt-3 text-xs text-zinc-500">No bookings affected right now. The gap is still open.</div>
+        <div className="mt-3 text-xs text-zinc-500">Nothing needs your attention here right now.</div>
       )}
     </div>
   );

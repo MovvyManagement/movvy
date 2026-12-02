@@ -21,7 +21,7 @@ export function Cities() {
             Where Movvy Moves
           </p>
           <h2 className="mt-2 text-3xl font-bold text-ink-900 sm:text-4xl">
-            Calgary, Edmonton, and Growing Across Alberta.
+            Calgary, Edmonton, and Growing Fast.
           </h2>
         </div>
 

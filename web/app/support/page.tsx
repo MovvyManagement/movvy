@@ -23,7 +23,7 @@ const PARTNER_EMAIL = 'partner@movvy.ca';
 const questions: { q: string; a: ReactNode }[] = [
   {
     q: 'Where does Movvy operate?',
-    a: 'Movvy books moves within Alberta.',
+    a: 'Movvy books moves in Calgary, Edmonton, Red Deer, Lethbridge, Medicine Hat, Fort McMurray and nearby communities, with more cities on the way.',
   },
   {
     q: 'How do I book a move?',
@@ -62,7 +62,7 @@ const questions: { q: string; a: ReactNode }[] = [
   },
   {
     q: 'Something was damaged. What do I do?',
-    a: `Tell us as soon as you can, in the app or by email at ${SUPPORT_EMAIL}, with photos of the damage and your move code. We'll work through it with you and the crew.`,
+    a: `Every crew carries its own insurance, and Movvy handles damage claims up to $5,000 for anything the crew is responsible for. Report it within 7 days of your move, in the app or by email at ${SUPPORT_EMAIL}, with photos of the damage and your move code.`,
   },
   {
     q: 'How do I delete my account?',

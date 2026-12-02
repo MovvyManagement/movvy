@@ -118,6 +118,7 @@ const TERMS: Section[] = [
     title: 'Disputes Between Users',
     body: [
       "Movvy provides a disputes mechanism within the App to help resolve issues between Customers and Movers. Movvy may, at its sole discretion, mediate disputes but is under no obligation to do so and makes no guarantee of any particular outcome. Movvy's decisions in disputes are final within the platform.",
+      'Damage claims: every Mover carries its own insurance. For loss or damage a Mover is responsible for, Movvy handles your claim and covers verified losses up to CAD $5,000 per move. Report it through support within 7 days of the move, with reasonable evidence such as photos. Any amount above that is settled between you, the Mover and the Mover\'s insurer.',
     ],
   },
   {
@@ -126,8 +127,8 @@ const TERMS: Section[] = [
     body: [
       'To the maximum extent permitted by law:',
       [
-        'Movvy is not liable for any damage to property, personal injury, or loss arising from a move arranged through the platform.',
-        "Movvy's total aggregate liability to you for any claim arising under these Terms will not exceed the amount you paid to Movvy in the 30 days preceding the claim.",
+        'Except for damage claims under section 9, Movvy is not liable for any damage to property, personal injury, or loss arising from a move arranged through the platform.',
+        "Apart from damage claims under section 9, Movvy's total aggregate liability to you for any claim arising under these Terms will not exceed the amount you paid to Movvy in the 30 days preceding the claim.",
         'Movvy is not liable for indirect, incidental, consequential, or punitive damages of any kind.',
       ],
     ],

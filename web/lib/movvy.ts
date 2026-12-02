@@ -14,7 +14,7 @@ export const ARRIVAL_WINDOW = '9:00 AM – 11:00 AM';
 // Set this to false to hide the Call button and leave chat as the only way to
 // reach the crew. The app's matching switch is in src/lib/features.ts.
 export const CREW_CALLING_ENABLED: boolean = true;
-export const TERMS_VERSION = '2026-06-02';
+export const TERMS_VERSION = '2026-12-02';
 export const MIN_PASSWORD_LENGTH = 10;
 const MIN_LEAD_DAYS = 3;
 const CALENDAR_DAYS = 21;

@@ -22,9 +22,9 @@ const archivoBlack = Archivo_Black({
   display: 'swap',
 });
 
-const TITLE = 'Movvy — Your Move, Booked in 60 Seconds';
+const TITLE = 'Movvy — Your Move, a Tap Away';
 const DESCRIPTION =
-  "Alberta's moving marketplace. Vetted crews, honest hourly pricing, live tracking " +
+  "The moving marketplace. Vetted crews, honest hourly pricing, live tracking " +
   'from pickup to drop-off. Calgary, Edmonton, Red Deer, and beyond.';
 
 export const metadata: Metadata = {
@@ -39,7 +39,8 @@ export const metadata: Metadata = {
     'moving Calgary',
     'movers Calgary',
     'moving Edmonton',
-    'Alberta moving company',
+    'Calgary moving company',
+    'Edmonton moving company',
     'moving app',
     'book movers',
   ],

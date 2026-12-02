@@ -3,15 +3,15 @@
 // the page a "real company, not a side project" credibility punch right
 // after the hero.
 //
-// Numbers should track real data once we have it; for now the values
-// mirror what we advertise everywhere else (4.9★, $2M insurance, etc.).
+// Only facts that are true today. Add ratings and move counts once real
+// customers have produced them; never invent them.
 // =============================================================================
 
 const stats = [
-  { value: '4.9★', label: 'Customer rating' },
-  { value: '$2M', label: 'Damage coverage' },
-  { value: '60s', label: 'To book a move' },
-  { value: '100%', label: 'Vetted Alberta crews' },
+  { value: '$5,000', label: 'Damage claims' },
+  { value: 'Live', label: 'Truck tracking' },
+  { value: 'Upfront', label: 'Price before you book' },
+  { value: '100%', label: 'Crews reviewed by Movvy' },
 ];
 
 export function Stats() {

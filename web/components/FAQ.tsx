@@ -30,7 +30,7 @@ const faqs = [
     // screens were removed and Customer Service now opens a chat with a person,
     // who raises the claim from the thread. Describe the door that's actually
     // there.
-    a: 'Every Movvy crew carries $2M commercial liability insurance and is background-checked before their first job. If something ever goes wrong, open Customer Service in the app — it puts you straight into a chat with our support team, and they handle the claim from there.',
+    a: 'Every Movvy crew is reviewed before their first job and carries its own insurance. If the crew damages something, Movvy handles your claim, up to $5,000 per move. If something ever goes wrong, open Customer Service in the app — it puts you straight into a chat with our support team, and they handle the claim from there.',
   },
   {
     q: "What if I don't need a full move — just one heavy item?",

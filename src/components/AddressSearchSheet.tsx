@@ -86,7 +86,7 @@ export function AddressSearchSheet({
     outcome === 'offline'
       ? 'Address search is offline — type the full address manually'
       : outcome === 'empty' && q.trim().length >= 6
-      ? 'No Alberta address matched. Movvy currently serves Alberta only — try an address within the province.'
+      ? 'No address matched in our service area. Movvy is live in Calgary, Edmonton and nearby cities.'
       : null;
   const note = pinError ?? (suggestions.length === 0 ? searchNote : null);
 
